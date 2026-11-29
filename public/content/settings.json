@@ -1,18 +1,19 @@
 {
-  "tawkPropertyId": "6aba72c8a233173448726f9c",
-  "tawkWidgetId": "1k3k50np0",
-  "whatsappNumber": "+971545705552",
+  "tawkPropertyId": "",
+  "tawkWidgetId": "",
+  "whatsappNumber": "",
   "social": {
-    "facebook": "https://facebook.com/shaiqmuhammad1986",
-    "instagram": "https://instagram.com/@shaiqmuhammad",
-    "tiktok": "https://tiktok.com/@shaiqmuhammad",
-    "x": "https://x.com/shaiq_muhammad",
-    "linkedin": "https://www.linkedin.com/company/shaiqmuhammad1986/"
+    "facebook": "",
+    "instagram": "",
+    "tiktok": "",
+    "x": "",
+    "linkedin": ""
   },
   "brand": {
     "logoPath": "",
     "faviconPath": "",
     "faviconPngPath": "",
+    "logoEmailPath": "",
     "version": ""
   }
 }
