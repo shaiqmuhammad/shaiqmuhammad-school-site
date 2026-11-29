@@ -1260,21 +1260,41 @@ export async function handleLive(request: Request, env: LiveEnv, action: string)
       const tracks = Array.isArray(body.tracks) ? body.tracks as Record<string, unknown>[] : [];
       const member = room.members.find((m) => m.id === a.id);
       const isHost = a.role === "admin" || a.id === room.teacherId;
-      for (const tr of tracks) {
+      // A subscriber's list of publications can be a moment behind the room (someone republished or left).
+      // Only publications that are live in THIS room are forwarded; stale ones come back as a retryable
+      // per-track error instead of failing every other track in the same request.
+      const forward: Record<string, unknown>[] = [];
+      const stale: { index: number; row: Record<string, unknown> }[] = [];
+      for (const [index, tr] of tracks.entries()) {
         if (String(tr.location) === "remote") {
           const pubSid = str(tr.sessionId, 80);
-          if (!room.pubs.some((p) => p.sessionId === pubSid)) return reply(origin, { error: "forbidden" }, 403);
+          const name = str(tr.trackName, 20);
+          const pub = room.pubs.find((p) => p.sessionId === pubSid);
+          if (!pub || (name && !pub.tracks.includes(name))) {
+            stale.push({ index, row: { trackName: name, sessionId: pubSid, errorCode: "not_found_track_error", errorDescription: "This camera or mic is not published in this room any more." } });
+            continue;
+          }
         }
         if (String(tr.location) === "local" && !isHost) {
           const name = str(tr.trackName, 20);
           const { denied } = allowedPubTracks(member, name ? [name] : []);
           if (denied.length) return reply(origin, { error: "not_allowed" }, 403);
         }
+        forward.push(tr);
+      }
+      if (!forward.length) {
+        if (!stale.length) return reply(origin, { error: "bad_tracks" }, 400);
+        return reply(origin, { tracks: stale.map((x) => x.row) }, 200);
       }
       const r = await sfuCall(env, "POST", `/sessions/${sessionId}/tracks/new`, {
         sessionDescription: body.sessionDescription,
-        tracks,
+        tracks: forward,
       });
+      if (stale.length && r.status < 400 && Array.isArray(r.json.tracks)) {
+        const merged = [...(r.json.tracks as unknown[])];
+        for (const x of stale) merged.splice(Math.min(x.index, merged.length), 0, x.row);
+        r.json.tracks = merged;
+      }
       return reply(origin, r.json, r.status);
     }
     if (op === "tracks-update") {

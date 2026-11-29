@@ -97,7 +97,7 @@ function SideTile({ label, stream, hand, off, online = true, allow, selfMedia, h
         )}
       </div>
       <div className="lb-side-meta">
-        <span className={`lb-live-dot ${online ? "" : "is-off"}`} title={online ? "Online" : "Offline"} aria-label={online ? "Online" : "Offline"} />
+        <span className={`lb-live-dot ${online ? "" : "is-off"}`} role="img" title={online ? "Online" : "Offline"} aria-label={online ? "Online" : "Offline"} />
         <span className="truncate" dir="auto">{label}</span>
         {hand ? <span aria-label="hand raised">✋</span> : null}
         {selfMedia && (
@@ -183,7 +183,7 @@ function Tile({ label, stream, hand, big, off, compact, size, featured, allow, o
       {allow}
       <div className="absolute inset-x-0 bottom-0 flex items-center justify-between bg-gradient-to-t from-black/70 to-transparent px-2 py-1 text-xs font-extrabold text-white sm:px-3 sm:py-2 sm:text-sm">
         <span className="flex min-w-0 items-center gap-1.5">
-          <span className={`lb-online ${online ? "" : "is-off"}`} title={online ? "Online" : "Offline"} aria-label={online ? "Online" : "Offline"} />
+          <span className={`lb-online ${online ? "" : "is-off"}`} role="img" title={online ? "Online" : "Offline"} aria-label={online ? "Online" : "Offline"} />
           <span className="truncate">{label}</span>
         </span>
         {hand ? <span className="animate-bounce text-xl sm:text-2xl" aria-label="hand raised">✋</span> : null}
@@ -237,7 +237,7 @@ function PipTile({ label, stream, min, onToggle, online = true }: { label: strin
       </div>
       <div className="lb-pip-meta">
         <span className="truncate">{label}</span>
-        <span className={`lb-live-dot ${online ? "" : "is-off"}`} title={online ? "Online" : "Offline"} aria-label={online ? "Online" : "Offline"} />
+        <span className={`lb-live-dot ${online ? "" : "is-off"}`} role="img" title={online ? "Online" : "Offline"} aria-label={online ? "Online" : "Offline"} />
       </div>
     </div>
   );
@@ -259,7 +259,7 @@ function StuTile({ label, stream, hand, off, color, allow, online = true }: { la
       {!hasVideo && <div className="lb-stu-face" aria-hidden>{off ? "😴" : "🙂"}</div>}
       {allow}
       <div className="lb-stu-meta">
-        <span className={`lb-online ${online ? "" : "is-off"}`} title={online ? "Online" : "Offline"} aria-label={online ? "Online" : "Offline"} />
+        <span className={`lb-online ${online ? "" : "is-off"}`} role="img" title={online ? "Online" : "Offline"} aria-label={online ? "Online" : "Offline"} />
         <span className="truncate">{label}</span>
         {hand ? <span aria-label="hand raised">✋</span> : null}
       </div>
@@ -269,7 +269,7 @@ function StuTile({ label, stream, hand, off, color, allow, online = true }: { la
 
 function DockBtn({ onClick, label, icon, on, end, leave, disabled, testid, badge, extraClass = "" }: { onClick: () => void; label: string; icon: string; on?: boolean; end?: boolean; leave?: boolean; disabled?: boolean; testid?: string; badge?: number; extraClass?: string }) {
   return (
-    <button type="button" data-testid={testid} disabled={disabled} onClick={onClick} className={`lb-ctl ${on ? "on" : ""} ${end ? "end" : ""} ${leave ? "leave" : ""} ${disabled ? "opacity-40" : ""} ${extraClass}`}>
+    <button type="button" data-testid={testid} disabled={disabled} onClick={onClick} aria-label={label} title={label} aria-pressed={on === undefined ? undefined : !!on} className={`lb-ctl ${on ? "on" : ""} ${end ? "end" : ""} ${leave ? "leave" : ""} ${disabled ? "opacity-40" : ""} ${extraClass}`}>
       <span className="lb-ico" aria-hidden>{icon}</span>
       <span className="lb-lab">{label}</span>
       {badge && badge > 0 ? <span className="lb-badge" data-testid="live-chat-unread-btn">{badge}</span> : null}
@@ -322,7 +322,7 @@ function LiveCountdown({ endsAt, isHost, onAdd, onSet, compact = false }: { ends
   const left = Math.max(0, Math.ceil((endsAt - now) / 1000));
   const mm = Math.floor(left / 60);
   const ss = String(left % 60).padStart(2, "0");
-  const tone = left <= 60 ? "bg-rose-500 text-white ring-rose-200 animate-pulse" : left <= 5 * 60 ? "bg-amber-400 text-[#3b2a00] ring-amber-100 animate-pulse" : "bg-emerald-400 text-[#10331c] ring-emerald-100";
+  const tone = left <= 60 ? "bg-rose-600 text-white ring-rose-200 animate-pulse" : left <= 5 * 60 ? "bg-amber-400 text-[#3b2a00] ring-amber-100 animate-pulse" : "bg-emerald-400 text-[#10331c] ring-emerald-100";
   const extras = isHost && (
         <span className="lb-head-timer-actions flex flex-wrap gap-1">
           <button type="button" className="rounded-full bg-white/20 px-2 py-0.5 text-xs font-bold" onClick={() => onAdd(5)} data-testid="live-ends-plus5">+5</button>
@@ -442,6 +442,7 @@ export function LiveLessonPage({ embedded = false, asAdmin: forceAdmin = false, 
   const [pipMin, setPipMin] = useState(false);
   const [sideOpen, setSideOpen] = useState(false);
   const [narrow, setNarrow] = useState(false);
+  const [midWidth, setMidWidth] = useState(false);
   const [trayRoot, setTrayRoot] = useState<HTMLDivElement | null>(null);
   const [teachRoot, setTeachRoot] = useState<HTMLDivElement | null>(null);
   const [toolsOpen, setToolsOpen] = useState(false);
@@ -488,10 +489,12 @@ export function LiveLessonPage({ embedded = false, asAdmin: forceAdmin = false, 
   const iAmPresenter = !!(room && (isHost || memberFloor(me, room.teacherId) === "presenter"));
   useEffect(() => {
     const mq = window.matchMedia("(max-width: 640px)");
-    const sync = () => setNarrow(mq.matches);
+    const mid = window.matchMedia("(max-width: 1180px)");
+    const sync = () => { setNarrow(mq.matches); setMidWidth(mid.matches); };
     sync();
     mq.addEventListener("change", sync);
-    return () => mq.removeEventListener("change", sync);
+    mid.addEventListener("change", sync);
+    return () => { mq.removeEventListener("change", sync); mid.removeEventListener("change", sync); };
   }, []);
 
   const loadList = useCallback(async () => {
@@ -1358,7 +1361,12 @@ export function LiveLessonPage({ embedded = false, asAdmin: forceAdmin = false, 
                 <ClassroomBrand variant="room" />
               </div>
               <div className="lb-meet">
-                <div className="lb-title" dir="auto">{room.title}</div>
+                {narrow ? (
+                  <div className="lb-meet-row">
+                    <div className="lb-title" dir="auto">{room.title}</div>
+                    <LiveCountdown endsAt={room.endsAt || room.created + 40 * 60_000} isHost={isHost} onAdd={addLessonMin} onSet={setLessonMin} compact />
+                  </div>
+                ) : <div className="lb-title" dir="auto">{room.title}</div>}
                 <button type="button" className="lb-sub" onClick={() => setShowPeople(true)} data-testid="live-people">
                   {[room.cls, room.section].filter(Boolean).join(" · ") || tr("Meeting", "اجتماع")}
                   {" · "}
@@ -1366,9 +1374,9 @@ export function LiveLessonPage({ embedded = false, asAdmin: forceAdmin = false, 
                 </button>
               </div>
               <div className="lb-top-actions">
-                <LiveCountdown endsAt={room.endsAt || room.created + 40 * 60_000} isHost={isHost} onAdd={addLessonMin} onSet={setLessonMin} compact={narrow} />
+                {!narrow && <LiveCountdown endsAt={room.endsAt || room.created + 40 * 60_000} isHost={isHost} onAdd={addLessonMin} onSet={setLessonMin} compact={midWidth} />}
                 <div className="relative">
-                  <button type="button" className="lb-view" onClick={() => setViewOpen((v) => !v)} data-testid="live-view-open" aria-expanded={viewOpen}>
+                  <button type="button" className="lb-view" onClick={() => setViewOpen((v) => !v)} data-testid="live-view-open" aria-expanded={viewOpen} aria-label={tr("Board view", "عرض السبورة")} title={tr("Board view", "عرض السبورة")}>
                     <span aria-hidden>{VIEW_CARDS.find((c) => c.id === viewMode)?.icon}</span>
                     <span className="lb-view-lab">{tr(VIEW_CARDS.find((c) => c.id === viewMode)?.en || "View", VIEW_CARDS.find((c) => c.id === viewMode)?.ar || "عرض")}</span>
                   </button>
@@ -1384,15 +1392,15 @@ export function LiveLessonPage({ embedded = false, asAdmin: forceAdmin = false, 
                   )}
                 </div>
                 <button type="button" className={`lb-focus ${roomFocused ? "is-on" : ""}`} onClick={() => void toggleRoomFocus()} data-testid="live-room-focus" data-focus-keep title={roomFocused ? tr("Exit Focus (Esc)", "إنهاء التركيز (Esc)") : tr("Focus — open the classroom full screen, with controls and tools still visible", "تركيز — افتح الصف بملء الشاشة مع بقاء أدوات التحكم")}>
-                  🎯 {roomFocused ? tr("Exit", "إنهاء") : tr("Focus", "تركيز")}
+                  <span aria-hidden>🎯</span> <span className="lb-focus-lab">{roomFocused ? tr("Exit", "إنهاء") : tr("Focus", "تركيز")}</span>
                 </button>
                 <button type="button" className="lb-side-toggle" onClick={() => setSideOpen(true)} data-testid="live-side-open" aria-label={tr("People and controls", "الحاضرون والأدوات")}>👥</button>
-                <button type="button" className="lb-head-btn lb-head-leave" onClick={leave} data-testid="live-leave">
+                <button type="button" className="lb-head-btn lb-head-leave" onClick={leave} data-testid="live-leave" aria-label={tr("Leave", "خروج")} title={tr("Leave", "خروج")}>
                   <LeaveIcon />
                   <span className="lb-head-long">{tr("Leave", "خروج")}</span>
                 </button>
                 {isHost && (
-                  <button type="button" className="lb-head-btn lb-head-end" onClick={endClass} data-testid="live-end">
+                  <button type="button" className="lb-head-btn lb-head-end" onClick={endClass} data-testid="live-end" aria-label={tr("End class", "إنهاء الحصة")} title={tr("End class", "إنهاء الحصة")}>
                     <PowerIcon />
                     <span className="lb-head-long">{tr("End class", "إنهاء الحصة")}</span>
                   </button>
@@ -1542,6 +1550,15 @@ export function LiveLessonPage({ embedded = false, asAdmin: forceAdmin = false, 
                   <div id="lb-tray-root" className="lb-tray-root lb-tools-rail" ref={setTrayRoot} data-testid="live-tools-rail" />
                   <div className="lb-stage">
                     {stageInner}
+                    {narrow && teacherMem && !sideOpen && (
+                      <PipTile
+                        label={shortWho(teacherMem)}
+                        stream={streamOf(teacherMem)}
+                        min={pipMin}
+                        onToggle={() => setPipMin((v) => !v)}
+                        online={teacherMem.present}
+                      />
+                    )}
                     <ClassAudio remotes={remotes} unlocked={hearOn} onBlocked={() => setNeedHear(true)} />
                     {needHear && !hearOn && (
                       <button type="button" className="lb-hear" onClick={unlockAudio} data-testid="live-hear">
@@ -1581,6 +1598,14 @@ export function LiveLessonPage({ embedded = false, asAdmin: forceAdmin = false, 
               );
             })()}
             <div className="lb-dock lb-bottom-strip" data-testid="live-bottom-strip" data-focus-keep>
+              {narrow && (
+                <div className="lb-phone-av" data-testid="live-phone-av" role="group" aria-label={tr("Camera and mic", "الكاميرا والميكروفون")}>
+                  <DockBtn testid="live-cam" icon={camOn ? "📷" : "🚫"} label={tr("Camera", "الكاميرا")} on={camOn} disabled={!isHost && !me?.camAllowed && !camOn} onClick={() => toggleCam().catch((e) => fail(e, "Camera", "الكاميرا"))} />
+                  <DockBtn testid="live-mic" icon={micOn ? "🎤" : "🔇"} label={tr("Mic", "الميكروفون")} on={micOn} disabled={!isHost && !me?.micAllowed && !micOn} onClick={() => toggleMic().catch((e) => fail(e, "Mic", "الميكروفون"))} />
+                  <DockBtn testid="live-hand" icon="✋" label={tr("Hand", "يد")} on={hand} onClick={() => toggleHand().catch(() => undefined)} />
+                  <DockBtn testid="live-chat-btn" icon="💬" label={tr("Chat", "دردشة")} on={showChat} onClick={() => setShowChat(true)} badge={chatUnread} />
+                </div>
+              )}
               <div id="lb-teach-tray" className="lb-teach-tray" ref={setTeachRoot} />
             </div>
             {isHost && asAdmin && !livePerms.recs && (

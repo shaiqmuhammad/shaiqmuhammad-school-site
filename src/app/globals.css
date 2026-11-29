@@ -1566,7 +1566,7 @@ html.lb-classroom .pub-main { display: flex; flex-direction: column; min-height:
   min-height: 0;
   display: flex;
 }
-.lb-head-timer button { color: inherit; }
+.lb-head-timer button:not(.inline-flex) { color: inherit; }
 .lb-side {
   flex: 0 0 228px;
   width: 228px;
@@ -1992,3 +1992,54 @@ html.lb-classroom .pub-main { display: flex; flex-direction: column; min-height:
 .dark .lb-goodbye-link { color: #fff8ec; }
 .lb-goodbye-link:focus-visible { outline: 3px solid #1b3a57; outline-offset: 3px; }
 .dark .lb-goodbye-link:focus-visible { outline-color: #fff8ec; }
+
+/* Live classroom layout fix (29 Nov 2026): board fills the space, whiteboard tools in the bottom tray,
+   classroom tools rail on the left under the header; phones keep the teacher video and camera/mic buttons. */
+.lb-phone-av { display: flex; flex: 0 0 auto; align-items: center; gap: 2px; padding-inline-end: 4px; border-inline-end: 1px solid rgba(27,58,87,.18); }
+.dark .lb-phone-av { border-inline-end-color: rgba(255,248,236,.22); }
+.lb-phone-av .lb-ctl { flex: 0 0 auto; width: 40px; min-width: 40px; height: 40px; padding: 0; border-radius: 12px; display: grid; place-items: center; }
+.lb-phone-av .lb-ctl .lb-lab { display: none; }
+.lb-phone-av .lb-ctl .lb-ico { font-size: 20px; line-height: 1; }
+.lb-phone-av .lb-ctl.on { background: #d8f3ef; box-shadow: inset 0 0 0 2px #047857; }
+.dark .lb-phone-av .lb-ctl.on { background: #134e4a; box-shadow: inset 0 0 0 2px #5eead4; }
+.lb-phone-av .lb-ctl:disabled { opacity: .55; }
+.lb-bottom-strip:has(.lb-phone-av) { min-height: 48px; }
+.lb-bottom-strip .lb-teach-tray:empty { display: none; }
+@media (max-width: 640px) {
+  /* the header row only has room for the logo next to the timer and buttons */
+  .lb-top .lb-site-name { display: none; }
+  .lb-top { grid-template-columns: auto minmax(0, 1fr); }
+  .lb-meet-row { display: flex; align-items: center; justify-content: center; gap: 8px; min-width: 0; }
+  .lb-meet-row .lb-title { min-width: 0; }
+  .lb-meet .lb-head-timer > button { font-size: 11px; padding: 2px 8px; }
+  .lb-top-actions { min-width: 0; justify-self: end; }
+  .lb-focus-lab { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .lb-focus { padding: 5px 8px; }
+  .lb-top [data-testid="live-ends-clock"] > button { font-size: 11px; padding: 3px 8px; }
+  .lb-stage .lb-pip { z-index: 30; }
+  /* phone: camera/mic row on its own line, whiteboard tools full width underneath */
+  .lb-bottom-strip:has(.lb-phone-av) { flex-wrap: wrap; row-gap: 2px; }
+  .lb-phone-av { width: 100%; justify-content: center; gap: 10px; border-inline-end: 0; padding-inline-end: 0; }
+  .lb-bottom-strip .lb-teach-tray:not(:empty) { flex-basis: 100%; }
+}
+@media (min-width: 641px) and (max-height: 640px) {
+  /* short laptop windows: all classroom tools stay visible in the left rail */
+  .lb-tools-rail, .lb-tray-root { flex-basis: 78px; }
+  .lb-tray-root [data-testid="live-tools-tray"] { padding: 4px 3px; border-radius: 24px; justify-content: space-evenly; overflow-y: auto; overflow-x: visible; scrollbar-width: none; }
+  .lb-tray-root [data-testid="live-tools-tray"] button[class*="group"] { width: 68px !important; padding: 1px 2px 0 !important; gap: 0 !important; min-height: 0 !important; }
+  .lb-tray-root [data-testid="live-tools-tray"] button[class*="group"] > span:first-child { width: 1.6rem; height: 1.6rem; font-size: 1rem; border-radius: 8px; }
+  .lb-tray-root [data-testid="live-tools-tray"] button[class*="group"] span.line-clamp-2 { font-size: 9px; line-height: 1.1; }
+}
+@media (min-width: 641px) {
+  /* the title shrinks (ellipsis) before the header buttons ever overlap it */
+  .lb-top { grid-template-columns: minmax(0, 1fr) minmax(0, max-content) auto; }
+  .lb-meet { overflow: hidden; }
+}
+
+/* Selected tool (solid light colour behind it): dark label so it stays readable in light and dark */
+.lb-tray-root button[aria-pressed="true"][class*="group"] span.line-clamp-2,
+.lb-bottom-strip button[aria-pressed="true"][class*="group"] span.line-clamp-2,
+.dark .lb-bottom-strip .lb-teach-bar button[aria-pressed="true"][class*="group"] span.line-clamp-2 { color: #0b1b2b; filter: none; text-shadow: none; }
+/* Give pen picker: keep light text on navy in dark mode too */
+.lb-bottom-strip select[data-testid="live-pen"],
+.dark .lb-bottom-strip select[data-testid="live-pen"] { background-color: #1b3a57 !important; color: #fff8ec !important; }
