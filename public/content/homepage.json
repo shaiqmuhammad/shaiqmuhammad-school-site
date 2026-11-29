@@ -38,7 +38,7 @@
     {
       "id": "teacher",
       "kind": "teacher",
-      "hidden": false
+      "hidden": true
     }
   ]
 }
