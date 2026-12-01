@@ -1,13 +1,13 @@
 {
   "hero": {
-    "name": "Al Mudarris",
-    "nameAr": "المدرّس",
-    "title": "Al Mudarris",
-    "titleAr": "المدرّس",
-    "bio": "Al Mudarris is a multi-school learning home: lessons, assessments, and Quran and Hadith encyclopedias in one calm place. Each school adds its own teachers, classes, and name.",
-    "bioAr": "المدرّس منصة تعليمية لأكثر من مدرسة: دروس وتقييمات وموسوعتا القرآن والحديث في مكان واحد هادئ. تضيف كل مدرسة معلميها وصفوفها واسمها.",
+    "name": "AI Mudarris",
+    "nameAr": "AI Mudarris",
+    "title": "AI Mudarris",
+    "titleAr": "AI Mudarris",
+    "bio": "AI Mudarris is a multi-school learning home: lessons, assessments, and Quran and Hadith encyclopedias in one calm place. Each school adds its own teachers, classes, and name.",
+    "bioAr": "AI Mudarris منصة تعليمية لأكثر من مدرسة: دروس وتقييمات وموسوعتا القرآن والحديث في مكان واحد هادئ. تضيف كل مدرسة معلميها وصفوفها واسمها.",
     "photo": "/logo.svg",
-    "email": "contact@almudarris.com",
+    "email": "info@aimudarris.com",
     "location": "",
     "locationAr": ""
   },
