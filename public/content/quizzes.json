@@ -10568,6 +10568,1569 @@
           "sc": "cu_mvdiwonde2033769#3"
         }
       ]
+    },
+    {
+      "id": "sow-fs2-surah-al-falaq",
+      "slug": "fs2-surah-al-falaq",
+      "title": "FS2 – Surah Al-Falaq",
+      "description": "Surah Al-Falaq (113:1–5): asking Allah, the Lord of the daybreak, for protection. Based on the FS2 lesson.",
+      "timeLimitMinutes": 10,
+      "showAnswers": true,
+      "certificateIndividual": false,
+      "certificateGroup": false,
+      "visible": false,
+      "active": false,
+      "published": false,
+      "updatedAt": "2026-12-02T12:00:00.000Z",
+      "questions": [
+        {
+          "id": "fal-q1",
+          "type": "multiple_choice",
+          "prompt": "How many verses are in Surah Al-Falaq?",
+          "options": [
+            "3",
+            "6",
+            "5",
+            "4"
+          ],
+          "correct": [
+            2
+          ],
+          "points": 1,
+          "explanation": "Surah Al-Falaq (113) has 5 verses (quran.com/113).",
+          "sc": "cu_mvzjbakp55891d44#0"
+        },
+        {
+          "id": "fal-q2",
+          "type": "multiple_choice",
+          "prompt": "What does “Al-Falaq” mean?",
+          "options": [
+            "The elephant",
+            "The mountain",
+            "The star",
+            "The daybreak"
+          ],
+          "correct": [
+            3
+          ],
+          "points": 1,
+          "explanation": "Al-Falaq means the daybreak. 113:1: “I seek refuge in the Lord of daybreak” (quran.com/113/1).",
+          "sc": "cu_mvzjbakp55891d44#0"
+        },
+        {
+          "id": "fal-q3",
+          "type": "fill_blank",
+          "prompt": "Say: “I seek refuge in the Lord of the ___.” (113:1)",
+          "options": [
+            "daybreak",
+            "sea"
+          ],
+          "correct": [],
+          "points": 1,
+          "blanks": [
+            [
+              "daybreak",
+              "Daybreak",
+              "dawn",
+              "Dawn"
+            ]
+          ],
+          "explanation": "113:1: “Say, I seek refuge in the Lord of daybreak” (quran.com/113/1).",
+          "sc": "cu_mvzjbakp55891d44#0"
+        },
+        {
+          "id": "fal-q4",
+          "type": "multiple_choice",
+          "prompt": "Which words begin Surah Al-Falaq?",
+          "options": [
+            "Alam nashrah laka sadrak",
+            "Qul a‘udhu bi Rabbil-falaq",
+            "Inna a‘taynaka al-kawthar",
+            "Qul huwa Allahu ahad"
+          ],
+          "correct": [
+            1
+          ],
+          "points": 1,
+          "explanation": "Surah Al-Falaq begins “Qul a‘udhu bi Rabbil-falaq” (113:1). Qul huwa Allahu ahad is Al-Ikhlas (112:1).",
+          "sc": "cu_mvzjbakp55891d44#0"
+        },
+        {
+          "id": "fal-q5",
+          "type": "multiple_choice",
+          "prompt": "Who do we ask to protect us in Surah Al-Falaq?",
+          "options": [
+            "A friend",
+            "The moon",
+            "A toy",
+            "Allah"
+          ],
+          "correct": [
+            3
+          ],
+          "points": 1,
+          "explanation": "We ask Allah, the Lord of the daybreak, for protection (113:1).",
+          "sc": "cu_mvzjbakp55891d44#1"
+        },
+        {
+          "id": "fal-q6",
+          "type": "true_false",
+          "prompt": "In Surah Al-Falaq we ask Allah to protect us from harm.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct": [
+            0
+          ],
+          "points": 1,
+          "explanation": "113:2: “from the evil of that which He created” – we ask Allah to protect us from harm (quran.com/113/2).",
+          "sc": "cu_mvzjbakp55891d44#1"
+        },
+        {
+          "id": "fal-q7",
+          "type": "multiple_choice",
+          "prompt": "Surah Al-Falaq asks for protection from the harm of…",
+          "options": [
+            "a soft pillow",
+            "a sweet apple",
+            "a bright sunny day",
+            "the dark night when it comes"
+          ],
+          "correct": [
+            3
+          ],
+          "points": 1,
+          "explanation": "113:3: “and from the evil of darkness when it settles” – the dark night (quran.com/113/3).",
+          "sc": "cu_mvzjbakp55891d44#1"
+        },
+        {
+          "id": "fal-q8",
+          "type": "multiple_choice",
+          "prompt": "When did the Prophet ﷺ say Al-Ikhlas, Al-Falaq and An-Nas and blow gently into his hands?",
+          "options": [
+            "At the park",
+            "On the bus",
+            "At bedtime",
+            "At lunch"
+          ],
+          "correct": [
+            2
+          ],
+          "points": 1,
+          "explanation": "Sahih al-Bukhari 5017: every night when he went to bed he cupped his hands, blew into them and recited these three Surahs (sunnah.com/bukhari:5017).",
+          "sc": "cu_mvzjbakp55891d44#2"
+        },
+        {
+          "id": "fal-q9",
+          "type": "multiple_choice",
+          "prompt": "You feel afraid at night. What can you do?",
+          "options": [
+            "Ask Allah to protect me and tell a trusted grown-up",
+            "Run outside alone",
+            "Hide and say nothing",
+            "Shout at my sister"
+          ],
+          "correct": [
+            0
+          ],
+          "points": 1,
+          "explanation": "We ask Allah for protection (113:1) and we also tell a trusted grown-up so we stay safe.",
+          "sc": "cu_mvzjbakp55891d44#2"
+        },
+        {
+          "id": "fal-q10",
+          "type": "true_false",
+          "prompt": "If something is not safe, I should tell a trusted grown-up.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct": [
+            0
+          ],
+          "points": 1,
+          "explanation": "Trusting Allah’s protection (113:1–5) goes together with staying safe and asking trusted grown-ups for help.",
+          "sc": "cu_mvzjbakp55891d44#2"
+        }
+      ],
+      "topic": "cu_mvzjbakp55891d44",
+      "subject": "Islamic B",
+      "teacher": "u_mv1dcr34cce3ba672a",
+      "topicInfo": {
+        "yr": "FS2",
+        "term": "Term 2",
+        "wk": 1,
+        "title": "Surah Al-Falaq"
+      }
+    },
+    {
+      "id": "sow-year-1-surah-al-maun",
+      "slug": "year-1-surah-al-maun",
+      "title": "Year 1 – Surah Al-Ma’un",
+      "description": "Surah Al-Ma’un (107:1–7): caring for orphans and poor people, sincere prayer and small kindnesses. Based on the Year 1 lesson.",
+      "timeLimitMinutes": 10,
+      "showAnswers": true,
+      "certificateIndividual": false,
+      "certificateGroup": false,
+      "visible": false,
+      "active": false,
+      "published": false,
+      "updatedAt": "2026-12-02T12:00:00.000Z",
+      "questions": [
+        {
+          "id": "mau-q1",
+          "type": "multiple_choice",
+          "prompt": "How many verses are in Surah Al-Ma’un?",
+          "options": [
+            "7",
+            "5",
+            "6",
+            "8"
+          ],
+          "correct": [
+            0
+          ],
+          "points": 1,
+          "explanation": "Surah Al-Ma’un (107) has 7 verses (quran.com/107).",
+          "sc": "cu_mvzjbakpc1cedfa0#0"
+        },
+        {
+          "id": "mau-q2",
+          "type": "multiple_choice",
+          "prompt": "Which word in the Surah means small kindnesses?",
+          "options": [
+            "Al-Ma’un",
+            "Al-Fil",
+            "Al-Falaq",
+            "Al-Qadr"
+          ],
+          "correct": [
+            0
+          ],
+          "points": 1,
+          "explanation": "107:7: “and withhold [simple] assistance” – Al-Ma’un means small help and kindness (quran.com/107/7).",
+          "sc": "cu_mvzjbakpc1cedfa0#0"
+        },
+        {
+          "id": "mau-q3",
+          "type": "fill_blank",
+          "prompt": "Verse 2: “That is the one who drives away the ___.”",
+          "options": [
+            "orphan",
+            "neighbour"
+          ],
+          "correct": [],
+          "points": 1,
+          "blanks": [
+            [
+              "orphan",
+              "Orphan"
+            ]
+          ],
+          "explanation": "107:2: “For that is the one who drives away the orphan” (quran.com/107/2).",
+          "sc": "cu_mvzjbakpc1cedfa0#0"
+        },
+        {
+          "id": "mau-q4",
+          "type": "true_false",
+          "prompt": "Surah Al-Ma’un is Surah number 107.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct": [
+            0
+          ],
+          "points": 1,
+          "explanation": "Surah Al-Ma’un is the 107th Surah of the Qur’an (quran.com/107).",
+          "sc": "cu_mvzjbakpc1cedfa0#0"
+        },
+        {
+          "id": "mau-q5",
+          "type": "multiple_choice",
+          "prompt": "Who does Surah Al-Ma’un tell us to care for?",
+          "options": [
+            "Only grown-ups",
+            "Only our friends",
+            "Orphans and poor people",
+            "Nobody"
+          ],
+          "correct": [
+            2
+          ],
+          "points": 1,
+          "explanation": "107:2–3 mention the orphan and feeding the poor (quran.com/107/2, quran.com/107/3).",
+          "sc": "cu_mvzjbakpc1cedfa0#1"
+        },
+        {
+          "id": "mau-q6",
+          "type": "true_false",
+          "prompt": "Surah Al-Ma’un warns about people who pray only to show off.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct": [
+            0
+          ],
+          "points": 1,
+          "explanation": "107:6: “Those who make show [of their deeds]” (quran.com/107/6). We pray for Allah.",
+          "sc": "cu_mvzjbakpc1cedfa0#1"
+        },
+        {
+          "id": "mau-q7",
+          "type": "multiple_choice",
+          "prompt": "What did the Prophet ﷺ say about the one who looks after an orphan?",
+          "options": [
+            "He will be near the Prophet ﷺ in Paradise",
+            "He will be tired",
+            "Nothing",
+            "He will get a prize in school"
+          ],
+          "correct": [
+            0
+          ],
+          "points": 1,
+          "explanation": "Sahih al-Bukhari 5304: “I and the one who looks after an orphan will be like this in Paradise” (sunnah.com/bukhari:5304).",
+          "sc": "cu_mvzjbakpc1cedfa0#1"
+        },
+        {
+          "id": "mau-q8",
+          "type": "multiple_choice",
+          "prompt": "Your friend has no snack. What is the kind choice?",
+          "options": [
+            "Hide my snack",
+            "Share some of my snack",
+            "Laugh at him",
+            "Eat mine quickly"
+          ],
+          "correct": [
+            1
+          ],
+          "points": 1,
+          "explanation": "107:3 teaches us to care for people in need. Sharing is a small kindness (Al-Ma’un).",
+          "sc": "cu_mvzjbakpc1cedfa0#2"
+        },
+        {
+          "id": "mau-q9",
+          "type": "multiple_choice",
+          "prompt": "Why do we pray?",
+          "options": [
+            "To please Allah",
+            "To be first",
+            "To show other people",
+            "To get a toy"
+          ],
+          "correct": [
+            0
+          ],
+          "points": 1,
+          "explanation": "107:5–6 warn against being careless in prayer and praying to show off. We pray to please Allah.",
+          "sc": "cu_mvzjbakpc1cedfa0#2"
+        },
+        {
+          "id": "mau-q10",
+          "type": "true_false",
+          "prompt": "Lending a pencil to a classmate is a small kindness.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct": [
+            0
+          ],
+          "points": 1,
+          "explanation": "107:7 criticises withholding small help. Lending something small is Al-Ma’un.",
+          "sc": "cu_mvzjbakpc1cedfa0#2"
+        }
+      ],
+      "year": 1,
+      "topic": "cu_mvzjbakpc1cedfa0",
+      "subject": "Islamic B",
+      "teacher": "u_mv1dcr34cce3ba672a",
+      "topicInfo": {
+        "yr": "Year 1",
+        "term": "Term 2",
+        "wk": 1,
+        "title": "Surah Al-Ma’un"
+      }
+    },
+    {
+      "id": "sow-year-2-surah-al-ikhlas",
+      "slug": "year-2-surah-al-ikhlas",
+      "title": "Year 2 – Surah Al-Ikhlas",
+      "description": "Surah Al-Ikhlas (112:1–4): Allah is One, As-Samad, and has no child or equal. Based on the Year 2 lesson.",
+      "timeLimitMinutes": 10,
+      "showAnswers": true,
+      "certificateIndividual": false,
+      "certificateGroup": false,
+      "visible": false,
+      "active": false,
+      "published": false,
+      "updatedAt": "2026-12-02T12:00:00.000Z",
+      "questions": [
+        {
+          "id": "ikh-q1",
+          "type": "multiple_choice",
+          "prompt": "How many verses are in Surah Al-Ikhlas?",
+          "options": [
+            "3",
+            "5",
+            "6",
+            "4"
+          ],
+          "correct": [
+            3
+          ],
+          "points": 1,
+          "explanation": "Surah Al-Ikhlas (112) has 4 verses (quran.com/112).",
+          "sc": "cu_mvdiwondbcb5bff7#0"
+        },
+        {
+          "id": "ikh-q2",
+          "type": "fill_blank",
+          "prompt": "112:1 “Say, He is Allah, ___.”",
+          "options": [
+            "One",
+            "Two"
+          ],
+          "correct": [],
+          "points": 1,
+          "blanks": [
+            [
+              "One",
+              "one",
+              "Ahad",
+              "ahad"
+            ]
+          ],
+          "explanation": "112:1: “Say, He is Allah, [who is] One” (quran.com/112/1). Ahad means One.",
+          "sc": "cu_mvdiwondbcb5bff7#0"
+        },
+        {
+          "id": "ikh-q3",
+          "type": "multiple_choice",
+          "prompt": "Which word means “the Eternal Refuge / the One everyone needs” (112:2)?",
+          "options": [
+            "Al-Layl",
+            "Al-Qadr",
+            "As-Samad",
+            "Al-Falaq"
+          ],
+          "correct": [
+            2
+          ],
+          "points": 1,
+          "explanation": "112:2: “Allah, the Eternal Refuge” – As-Samad (quran.com/112/2).",
+          "sc": "cu_mvdiwondbcb5bff7#0"
+        },
+        {
+          "id": "ikh-q4",
+          "type": "true_false",
+          "prompt": "Surah Al-Ikhlas is Surah number 112.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct": [
+            0
+          ],
+          "points": 1,
+          "explanation": "Surah Al-Ikhlas is the 112th Surah (quran.com/112).",
+          "sc": "cu_mvdiwondbcb5bff7#0"
+        },
+        {
+          "id": "ikh-q5",
+          "type": "multiple_choice",
+          "prompt": "What does Tawhid mean?",
+          "options": [
+            "Believing that Allah is One",
+            "Going to Hajj",
+            "Fasting in Ramadan",
+            "Giving charity"
+          ],
+          "correct": [
+            0
+          ],
+          "points": 1,
+          "explanation": "Tawhid is believing in the Oneness of Allah – the lesson of Surah Al-Ikhlas.",
+          "sc": "cu_mvdiwondbcb5bff7#1"
+        },
+        {
+          "id": "ikh-q6",
+          "type": "true_false",
+          "prompt": "Allah has a child.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct": [
+            1
+          ],
+          "points": 1,
+          "explanation": "112:3: “He neither begets nor is born” (quran.com/112/3).",
+          "sc": "cu_mvdiwondbcb5bff7#1"
+        },
+        {
+          "id": "ikh-q7",
+          "type": "multiple_choice",
+          "prompt": "What did the Prophet ﷺ say about Surah Al-Ikhlas?",
+          "options": [
+            "It is equal to one-third of the Qur’an",
+            "It is not important",
+            "It is longer than Al-Baqarah",
+            "It is only for children"
+          ],
+          "correct": [
+            0
+          ],
+          "points": 1,
+          "explanation": "Sahih al-Bukhari 5013: “this Surah is equal to one-third of the Qur’an” (sunnah.com/bukhari:5013).",
+          "sc": "cu_mvdiwondbcb5bff7#1"
+        },
+        {
+          "id": "ikh-q8",
+          "type": "multiple_choice",
+          "prompt": "Who do we ask for help in dua?",
+          "options": [
+            "Allah only",
+            "Anyone",
+            "A lucky toy",
+            "A star"
+          ],
+          "correct": [
+            0
+          ],
+          "points": 1,
+          "explanation": "Surah Al-Ikhlas teaches that Allah is One and the Eternal Refuge (112:1–2): we ask Him.",
+          "sc": "cu_mvdiwondbcb5bff7#2"
+        },
+        {
+          "id": "ikh-q9",
+          "type": "multiple_choice",
+          "prompt": "A friend says, “My lucky toy will help me.” What do you say?",
+          "options": [
+            "Only Allah can help us",
+            "Ask the moon",
+            "I don’t know",
+            "Yes, toys help"
+          ],
+          "correct": [
+            0
+          ],
+          "points": 1,
+          "explanation": "112:2: Allah is As-Samad – everyone needs Him. Only Allah can help us.",
+          "sc": "cu_mvdiwondbcb5bff7#2"
+        },
+        {
+          "id": "ikh-q10",
+          "type": "true_false",
+          "prompt": "Saying Alhamdulillah shows I know that Allah is the One who gives.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct": [
+            0
+          ],
+          "points": 1,
+          "explanation": "Because Allah is the Eternal Refuge (112:2), we thank Him and ask Him.",
+          "sc": "cu_mvdiwondbcb5bff7#2"
+        }
+      ],
+      "year": 2,
+      "topic": "cu_mvdiwondbcb5bff7",
+      "subject": "Islamic B",
+      "teacher": "u_mv1dcr34cce3ba672a",
+      "topicInfo": {
+        "yr": "Year 2",
+        "term": "Term 2",
+        "wk": 1,
+        "title": "Surah Al-Ikhlas"
+      }
+    },
+    {
+      "id": "sow-year-3-surah-al-qadr",
+      "slug": "year-3-surah-al-qadr",
+      "title": "Year 3 – Surah Al-Qadr",
+      "description": "Surah Al-Qadr (97:1–5): the Night of Decree, better than a thousand months. Based on the Year 3 lesson.",
+      "timeLimitMinutes": 10,
+      "showAnswers": true,
+      "certificateIndividual": false,
+      "certificateGroup": false,
+      "visible": false,
+      "active": false,
+      "published": false,
+      "updatedAt": "2026-12-02T12:00:00.000Z",
+      "questions": [
+        {
+          "id": "qad-q1",
+          "type": "multiple_choice",
+          "prompt": "How many verses are in Surah Al-Qadr?",
+          "options": [
+            "6",
+            "7",
+            "5",
+            "4"
+          ],
+          "correct": [
+            2
+          ],
+          "points": 1,
+          "explanation": "Surah Al-Qadr (97) has 5 verses (quran.com/97).",
+          "sc": "cu_mvdiwond2304ed0d#0"
+        },
+        {
+          "id": "qad-q2",
+          "type": "fill_blank",
+          "prompt": "97:3 “The Night of Decree is better than a thousand ___.”",
+          "options": [
+            "months",
+            "years"
+          ],
+          "correct": [],
+          "points": 1,
+          "blanks": [
+            [
+              "months",
+              "Months",
+              "month"
+            ]
+          ],
+          "explanation": "97:3: “The Night of Decree is better than a thousand months” (quran.com/97/3).",
+          "sc": "cu_mvdiwond2304ed0d#0"
+        },
+        {
+          "id": "qad-q3",
+          "type": "multiple_choice",
+          "prompt": "What did Allah send down in the Night of Decree (97:1)?",
+          "options": [
+            "The Kaaba",
+            "The Qur’an",
+            "The rain",
+            "Zamzam"
+          ],
+          "correct": [
+            1
+          ],
+          "points": 1,
+          "explanation": "97:1: “Indeed, We sent it [i.e., the Qur’an] down during the Night of Decree” (quran.com/97/1).",
+          "sc": "cu_mvdiwond2304ed0d#0"
+        },
+        {
+          "id": "qad-q4",
+          "type": "multiple_choice",
+          "prompt": "Who descends with the angels in 97:4?",
+          "options": [
+            "Mika’il",
+            "The Spirit (Jibril)",
+            "Israfil",
+            "Malik"
+          ],
+          "correct": [
+            1
+          ],
+          "points": 1,
+          "explanation": "97:4: “The angels and the Spirit [i.e., Gabriel] descend therein” (quran.com/97/4).",
+          "sc": "cu_mvdiwond2304ed0d#0"
+        },
+        {
+          "id": "qad-q5",
+          "type": "multiple_choice",
+          "prompt": "How does 97:5 describe the night?",
+          "options": [
+            "Rain until dawn",
+            "Fear until dawn",
+            "Cold until dawn",
+            "Peace until dawn"
+          ],
+          "correct": [
+            3
+          ],
+          "points": 1,
+          "explanation": "97:5: “Peace it is until the emergence of dawn” (quran.com/97/5).",
+          "sc": "cu_mvdiwond2304ed0d#1"
+        },
+        {
+          "id": "qad-q6",
+          "type": "true_false",
+          "prompt": "Laylat al-Qadr is better than a thousand months.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct": [
+            0
+          ],
+          "points": 1,
+          "explanation": "97:3 (quran.com/97/3).",
+          "sc": "cu_mvdiwond2304ed0d#1"
+        },
+        {
+          "id": "qad-q7",
+          "type": "multiple_choice",
+          "prompt": "Sahih al-Bukhari 2014: what is the reward for standing in prayer in the night of Qadr with faith, hoping for Allah’s reward?",
+          "options": [
+            "Nothing",
+            "His previous sins are forgiven",
+            "He never gets tired",
+            "He gets a gift of gold"
+          ],
+          "correct": [
+            1
+          ],
+          "points": 1,
+          "explanation": "Sahih al-Bukhari 2014: “…then all his previous sins will be forgiven” (sunnah.com/bukhari:2014).",
+          "sc": "cu_mvdiwond2304ed0d#1"
+        },
+        {
+          "id": "qad-q8",
+          "type": "multi_select",
+          "prompt": "Which are good ways to seek Laylat al-Qadr? (select all that apply)",
+          "options": [
+            "Pray at night",
+            "Make dua",
+            "Recite the Qur’an",
+            "Waste time",
+            "Argue with people"
+          ],
+          "correct": [
+            0,
+            1,
+            2
+          ],
+          "points": 2,
+          "explanation": "Pray, make dua and recite the Qur’an (97:1–5; Bukhari 2014).",
+          "sc": "cu_mvdiwond2304ed0d#2"
+        },
+        {
+          "id": "qad-q9",
+          "type": "multiple_choice",
+          "prompt": "Which intention does Bukhari 2014 mention?",
+          "options": [
+            "To be seen by people",
+            "Sincere faith and hoping for Allah’s reward",
+            "To win a prize",
+            "To finish quickly"
+          ],
+          "correct": [
+            1
+          ],
+          "points": 1,
+          "explanation": "Sahih al-Bukhari 2014: “out of sincere faith and hoping for a reward from Allah” (sunnah.com/bukhari:2014).",
+          "sc": "cu_mvdiwond2304ed0d#2"
+        },
+        {
+          "id": "qad-q10",
+          "type": "true_false",
+          "prompt": "We should do extra worship only so that people see us.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct": [
+            1
+          ],
+          "points": 1,
+          "explanation": "Bukhari 2014 teaches sincere faith and hoping for Allah’s reward.",
+          "sc": "cu_mvdiwond2304ed0d#2"
+        }
+      ],
+      "year": 3,
+      "topic": "cu_mvdiwond2304ed0d",
+      "subject": "Islamic B",
+      "teacher": "u_mv1dcr34cce3ba672a",
+      "topicInfo": {
+        "yr": "Year 3",
+        "term": "Term 2",
+        "wk": 1,
+        "title": "Surah Al-Qadr"
+      }
+    },
+    {
+      "id": "sow-year-4-surah-al-layl",
+      "slug": "year-4-surah-al-layl",
+      "title": "Year 4 – Surah Al-Layl",
+      "description": "Surah Al-Layl (92:1–21): the giver who fears Allah, the miser, and seeking Allah’s face. Based on the Year 4 lesson.",
+      "timeLimitMinutes": 8,
+      "showAnswers": true,
+      "certificateIndividual": false,
+      "certificateGroup": false,
+      "visible": false,
+      "active": false,
+      "published": false,
+      "updatedAt": "2026-12-02T12:00:00.000Z",
+      "questions": [
+        {
+          "id": "lay-q1",
+          "type": "multiple_choice",
+          "prompt": "How many verses are in Surah Al-Layl?",
+          "options": [
+            "19",
+            "22",
+            "21",
+            "20"
+          ],
+          "correct": [
+            2
+          ],
+          "points": 1,
+          "explanation": "Surah Al-Layl (92) has 21 verses (quran.com/92).",
+          "sc": "cu_mvdiwondbd20c152#0"
+        },
+        {
+          "id": "lay-q2",
+          "type": "fill_blank",
+          "prompt": "92:7 “We will ease him toward ___.”",
+          "options": [
+            "ease",
+            "difficulty"
+          ],
+          "correct": [],
+          "points": 1,
+          "blanks": [
+            [
+              "ease",
+              "Ease"
+            ]
+          ],
+          "explanation": "92:7: “We will ease him toward ease” (quran.com/92/7).",
+          "sc": "cu_mvdiwondbd20c152#0"
+        },
+        {
+          "id": "lay-q3",
+          "type": "multiple_choice",
+          "prompt": "What does Allah swear by in verses 1–2?",
+          "options": [
+            "The sun and the moon",
+            "The mountains and the rivers",
+            "The night and the day",
+            "The sea and the land"
+          ],
+          "correct": [
+            2
+          ],
+          "points": 1,
+          "explanation": "92:1–2: “By the night when it covers and [by] the day when it appears” (quran.com/92/1, quran.com/92/2).",
+          "sc": "cu_mvdiwondbd20c152#0"
+        },
+        {
+          "id": "lay-q4",
+          "type": "multiple_choice",
+          "prompt": "Surah Al-Layl is Surah number…",
+          "options": [
+            "91",
+            "92",
+            "93",
+            "94"
+          ],
+          "correct": [
+            1
+          ],
+          "points": 1,
+          "explanation": "Surah Al-Layl is the 92nd Surah (quran.com/92).",
+          "sc": "cu_mvdiwondbd20c152#0"
+        },
+        {
+          "id": "lay-q5",
+          "type": "multiple_choice",
+          "prompt": "92:5–7: Allah will ease towards ease the one who…",
+          "options": [
+            "forgets Allah",
+            "gives, fears Allah and believes in the best reward",
+            "denies the best reward",
+            "keeps everything"
+          ],
+          "correct": [
+            1
+          ],
+          "points": 1,
+          "explanation": "92:5–7 (quran.com/92/5, quran.com/92/6, quran.com/92/7).",
+          "sc": "cu_mvdiwondbd20c152#1"
+        },
+        {
+          "id": "lay-q6",
+          "type": "multiple_choice",
+          "prompt": "92:8–10: the one who withholds and denies the best reward – Allah will ease him toward…",
+          "options": [
+            "Paradise",
+            "difficulty",
+            "ease",
+            "wealth"
+          ],
+          "correct": [
+            1
+          ],
+          "points": 1,
+          "explanation": "92:10: “We will ease him toward difficulty” (quran.com/92/10).",
+          "sc": "cu_mvdiwondbd20c152#1"
+        },
+        {
+          "id": "lay-q7",
+          "type": "true_false",
+          "prompt": "92:11 says wealth will always help the miser when he falls.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct": [
+            1
+          ],
+          "points": 1,
+          "explanation": "92:11: “And what will his wealth avail him when he falls?” (quran.com/92/11).",
+          "sc": "cu_mvdiwondbd20c152#1"
+        },
+        {
+          "id": "lay-q8",
+          "type": "multiple_choice",
+          "prompt": "Sahih al-Bukhari 1442: what does one angel say each day about the one who spends in Allah’s cause?",
+          "options": [
+            "O Allah, compensate him",
+            "O Allah, ignore him",
+            "O Allah, make him rich only",
+            "Nothing"
+          ],
+          "correct": [
+            0
+          ],
+          "points": 1,
+          "explanation": "Sahih al-Bukhari 1442: “O Allah! Compensate every person who spends in Your Cause” (sunnah.com/bukhari:1442).",
+          "sc": "cu_mvdiwondbd20c152#2"
+        },
+        {
+          "id": "lay-q9",
+          "type": "multiple_choice",
+          "prompt": "92:18–20: the righteous person gives his wealth…",
+          "options": [
+            "to be famous",
+            "to purify himself, seeking the face of his Lord",
+            "to get a favour back",
+            "to show off"
+          ],
+          "correct": [
+            1
+          ],
+          "points": 1,
+          "explanation": "92:18–20 (quran.com/92/18, quran.com/92/19, quran.com/92/20).",
+          "sc": "cu_mvdiwondbd20c152#2"
+        },
+        {
+          "id": "lay-q10",
+          "type": "multiple_choice",
+          "prompt": "Your class collects money for people in need. Which is the best intention?",
+          "options": [
+            "To copy others",
+            "To be first",
+            "To be praised",
+            "To please Allah"
+          ],
+          "correct": [
+            3
+          ],
+          "points": 1,
+          "explanation": "92:20: “only seeking the face [i.e., acceptance] of his Lord, Most High” (quran.com/92/20).",
+          "sc": "cu_mvdiwondbd20c152#2"
+        }
+      ],
+      "year": 4,
+      "topic": "cu_mvdiwondbd20c152",
+      "subject": "Islamic B",
+      "teacher": "u_mv1dcr34cce3ba672a",
+      "topicInfo": {
+        "yr": "Year 4",
+        "term": "Term 2",
+        "wk": 1,
+        "title": "Surah Al-Layl"
+      }
+    },
+    {
+      "id": "sow-year-5-surah-at-tariq-1",
+      "slug": "year-5-surah-at-tariq-1",
+      "title": "Year 5 – Surah At-Tariq (1)",
+      "description": "Surah At-Tariq (86:1–8): the night-comer, the protector over every soul, creation and Allah’s power to bring man back. Based on the Year 5 lesson.",
+      "timeLimitMinutes": 8,
+      "showAnswers": true,
+      "certificateIndividual": false,
+      "certificateGroup": false,
+      "visible": false,
+      "active": false,
+      "published": false,
+      "updatedAt": "2026-12-02T12:00:00.000Z",
+      "questions": [
+        {
+          "id": "tar-q1",
+          "type": "multiple_choice",
+          "prompt": "86:1–3: what is “the night-comer” (At-Tariq)?",
+          "options": [
+            "The moon",
+            "The wind",
+            "The piercing star",
+            "The sun"
+          ],
+          "correct": [
+            2
+          ],
+          "points": 1,
+          "explanation": "86:3: “It is the piercing star” (quran.com/86/3).",
+          "sc": "cu_mvdiwond9efc7a9a#0"
+        },
+        {
+          "id": "tar-q2",
+          "type": "fill_blank",
+          "prompt": "86:4 “There is no soul but that it has over it a ___.”",
+          "options": [
+            "protector",
+            "teacher"
+          ],
+          "correct": [],
+          "points": 1,
+          "blanks": [
+            [
+              "protector",
+              "Protector",
+              "guardian",
+              "Guardian"
+            ]
+          ],
+          "explanation": "86:4: “There is no soul but that it has over it a protector” (quran.com/86/4).",
+          "sc": "cu_mvdiwond9efc7a9a#0"
+        },
+        {
+          "id": "tar-q3",
+          "type": "multiple_choice",
+          "prompt": "86:6: man was created from…",
+          "options": [
+            "light",
+            "fire",
+            "clay and water only",
+            "a fluid, ejected"
+          ],
+          "correct": [
+            3
+          ],
+          "points": 1,
+          "explanation": "86:6: “He was created from a fluid, ejected” (quran.com/86/6).",
+          "sc": "cu_mvdiwond9efc7a9a#0"
+        },
+        {
+          "id": "tar-q4",
+          "type": "true_false",
+          "prompt": "Surah At-Tariq is Surah number 86.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct": [
+            0
+          ],
+          "points": 1,
+          "explanation": "Surah At-Tariq is the 86th Surah (quran.com/86).",
+          "sc": "cu_mvdiwond9efc7a9a#0"
+        },
+        {
+          "id": "tar-q5",
+          "type": "multiple_choice",
+          "prompt": "Why does Allah tell man to observe from what he was created (86:5)?",
+          "options": [
+            "To scare children",
+            "To remind him that Allah is able to bring him back",
+            "To make him proud",
+            "No reason"
+          ],
+          "correct": [
+            1
+          ],
+          "points": 1,
+          "explanation": "86:5–8: after creation is described, 86:8 says Allah is able to return him to life (quran.com/86/5, quran.com/86/8).",
+          "sc": "cu_mvdiwond9efc7a9a#1"
+        },
+        {
+          "id": "tar-q6",
+          "type": "multiple_choice",
+          "prompt": "86:8 teaches that Allah is…",
+          "options": [
+            "Unable to repeat creation",
+            "Far from creation",
+            "Only a judge",
+            "Able to bring man back to life"
+          ],
+          "correct": [
+            3
+          ],
+          "points": 1,
+          "explanation": "86:8: “Indeed, He [i.e., Allah], to return him [to life], is Able” (quran.com/86/8).",
+          "sc": "cu_mvdiwond9efc7a9a#1"
+        },
+        {
+          "id": "tar-q7",
+          "type": "multiple_choice",
+          "prompt": "Sahih al-Bukhari 3208: which of these is NOT one of the four things the angel is ordered to write?",
+          "options": [
+            "His favourite food",
+            "His livelihood",
+            "His deeds",
+            "His date of death"
+          ],
+          "correct": [
+            0
+          ],
+          "points": 1,
+          "explanation": "Sahih al-Bukhari 3208: deeds, livelihood, (date of) death and whether he will be blessed or wretched (sunnah.com/bukhari:3208).",
+          "sc": "cu_mvdiwond9efc7a9a#1"
+        },
+        {
+          "id": "tar-q8",
+          "type": "true_false",
+          "prompt": "Remembering that every soul has a protector over it should make us honest even when nobody sees us.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct": [
+            0
+          ],
+          "points": 1,
+          "explanation": "86:4 reminds us that we are accountable. Honesty in private shows this.",
+          "sc": "cu_mvdiwond9efc7a9a#2"
+        },
+        {
+          "id": "tar-q9",
+          "type": "multiple_choice",
+          "prompt": "You find a lost pencil case and nobody saw you pick it up. What do you do?",
+          "options": [
+            "Hand it to the teacher",
+            "Hide it",
+            "Throw it away",
+            "Keep it"
+          ],
+          "correct": [
+            0
+          ],
+          "points": 1,
+          "explanation": "Being accountable (86:4) means doing the right thing even when no one sees.",
+          "sc": "cu_mvdiwond9efc7a9a#2"
+        },
+        {
+          "id": "tar-q10",
+          "type": "multiple_choice",
+          "prompt": "Which choice shows accountability?",
+          "options": [
+            "Pretend it did not happen",
+            "Admit a mistake and put it right",
+            "Blame a friend",
+            "Say nothing"
+          ],
+          "correct": [
+            1
+          ],
+          "points": 1,
+          "explanation": "86:4 and 86:8 remind us that Allah knows our deeds and we will return to Him.",
+          "sc": "cu_mvdiwond9efc7a9a#2"
+        }
+      ],
+      "year": 5,
+      "topic": "cu_mvdiwond9efc7a9a",
+      "subject": "Islamic B",
+      "teacher": "u_mv1dcr34cce3ba672a",
+      "topicInfo": {
+        "yr": "Year 5",
+        "term": "Term 2",
+        "wk": 1,
+        "title": "Surah At-Tariq (1)"
+      }
+    },
+    {
+      "id": "sow-year-6-surah-at-takwir-1",
+      "slug": "year-6-surah-at-takwir-1",
+      "title": "Year 6 – Surah At-Takwir (1)",
+      "description": "Surah At-Takwir (81:1–14): the signs of the Day of Judgement and each soul knowing what it has brought. Based on the Year 6 lesson.",
+      "timeLimitMinutes": 8,
+      "showAnswers": true,
+      "certificateIndividual": false,
+      "certificateGroup": false,
+      "visible": false,
+      "active": false,
+      "published": false,
+      "updatedAt": "2026-12-02T12:00:00.000Z",
+      "questions": [
+        {
+          "id": "tak1-q1",
+          "type": "multiple_choice",
+          "prompt": "81:1: what happens to the sun?",
+          "options": [
+            "It is divided in two",
+            "It rises in the west only",
+            "It becomes bigger",
+            "It is wrapped up [in darkness]"
+          ],
+          "correct": [
+            3
+          ],
+          "points": 1,
+          "explanation": "81:1: “When the sun is wrapped up [in darkness]” (quran.com/81/1).",
+          "sc": "cu_mvdiwondbd55f8fd#0"
+        },
+        {
+          "id": "tak1-q2",
+          "type": "fill_blank",
+          "prompt": "81:14 “A soul will then know what it has ___.”",
+          "options": [
+            "brought",
+            "forgotten"
+          ],
+          "correct": [],
+          "points": 1,
+          "blanks": [
+            [
+              "brought",
+              "Brought"
+            ]
+          ],
+          "explanation": "81:14: “A soul will [then] know what it has brought [with it]” (quran.com/81/14).",
+          "sc": "cu_mvdiwondbd55f8fd#0"
+        },
+        {
+          "id": "tak1-q3",
+          "type": "multiple_choice",
+          "prompt": "81:3: what happens to the mountains?",
+          "options": [
+            "They are covered by snow",
+            "They grow",
+            "They are removed",
+            "They turn green"
+          ],
+          "correct": [
+            2
+          ],
+          "points": 1,
+          "explanation": "81:3: “And when the mountains are removed” (quran.com/81/3).",
+          "sc": "cu_mvdiwondbd55f8fd#0"
+        },
+        {
+          "id": "tak1-q4",
+          "type": "multiple_choice",
+          "prompt": "In which verse are the pages (of deeds) spread?",
+          "options": [
+            "81:14",
+            "81:10",
+            "81:4",
+            "81:2"
+          ],
+          "correct": [
+            1
+          ],
+          "points": 1,
+          "explanation": "81:10: “And when the pages are spread [i.e., made public]” (quran.com/81/10).",
+          "sc": "cu_mvdiwondbd55f8fd#0"
+        },
+        {
+          "id": "tak1-q5",
+          "type": "multiple_choice",
+          "prompt": "81:8–9: the girl who was buried alive is asked…",
+          "options": [
+            "For what sin she was killed",
+            "Where she lived",
+            "Who her friend was",
+            "Nothing"
+          ],
+          "correct": [
+            0
+          ],
+          "points": 1,
+          "explanation": "81:9: “For what sin she was killed” – the Qur’an condemns this injustice (quran.com/81/8, quran.com/81/9).",
+          "sc": "cu_mvdiwondbd55f8fd#1"
+        },
+        {
+          "id": "tak1-q6",
+          "type": "multiple_choice",
+          "prompt": "Which two are mentioned in 81:12–13?",
+          "options": [
+            "Day and night",
+            "Rain and wind",
+            "Sun and moon",
+            "Hellfire set ablaze and Paradise brought near"
+          ],
+          "correct": [
+            3
+          ],
+          "points": 1,
+          "explanation": "81:12–13 (quran.com/81/12, quran.com/81/13).",
+          "sc": "cu_mvdiwondbd55f8fd#1"
+        },
+        {
+          "id": "tak1-q7",
+          "type": "multiple_choice",
+          "prompt": "Sahih Muslim 2864: on the Day of Resurrection people will be in sweat according to their…",
+          "options": [
+            "deeds",
+            "wealth",
+            "names",
+            "age"
+          ],
+          "correct": [
+            0
+          ],
+          "points": 1,
+          "explanation": "Sahih Muslim 2864: “The people would be submerged in perspiration according to their deeds” (sunnah.com/muslim:2864).",
+          "sc": "cu_mvdiwondbd55f8fd#1"
+        },
+        {
+          "id": "tak1-q8",
+          "type": "true_false",
+          "prompt": "81:10 reminds us that our deeds will be made public, so we should be honest even when nobody sees.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct": [
+            0
+          ],
+          "points": 1,
+          "explanation": "81:10 and 81:14 (quran.com/81/10, quran.com/81/14).",
+          "sc": "cu_mvdiwondbd55f8fd#2"
+        },
+        {
+          "id": "tak1-q9",
+          "type": "multiple_choice",
+          "prompt": "A funny but unkind message about a classmate is sent to your group chat. What do you do?",
+          "options": [
+            "Laugh and keep it",
+            "Forward it",
+            "Do not forward it and tell a trusted adult",
+            "Reply with a worse one"
+          ],
+          "correct": [
+            2
+          ],
+          "points": 1,
+          "explanation": "Pages of deeds will be spread (81:10) and a soul will know what it has brought (81:14).",
+          "sc": "cu_mvdiwondbd55f8fd#2"
+        },
+        {
+          "id": "tak1-q10",
+          "type": "multiple_choice",
+          "prompt": "Which action shows readiness to meet Allah?",
+          "options": [
+            "Waiting until I am older",
+            "Only praying when watched",
+            "Ignoring wrong",
+            "Doing good deeds privately and publicly"
+          ],
+          "correct": [
+            3
+          ],
+          "points": 1,
+          "explanation": "81:14: every soul will know what it has brought. Prepare with good deeds now.",
+          "sc": "cu_mvdiwondbd55f8fd#2"
+        }
+      ],
+      "year": 6,
+      "topic": "cu_mvdiwondbd55f8fd",
+      "subject": "Islamic B",
+      "teacher": "u_mv1dcr34cce3ba672a",
+      "topicInfo": {
+        "yr": "Year 6",
+        "term": "Term 2",
+        "wk": 1,
+        "title": "Surah At-Takwir (1)"
+      }
+    },
+    {
+      "id": "sow-year-6-surah-at-takwir-2",
+      "slug": "year-6-surah-at-takwir-2",
+      "title": "Year 6 – Surah At-Takwir (2)",
+      "description": "Surah At-Takwir (81:15–29): the noble messenger, the Prophet ﷺ, and the Qur’an as a reminder to the worlds. Based on the Year 6 lesson.",
+      "timeLimitMinutes": 8,
+      "showAnswers": true,
+      "certificateIndividual": false,
+      "certificateGroup": false,
+      "visible": false,
+      "active": false,
+      "published": false,
+      "updatedAt": "2026-12-02T12:00:00.000Z",
+      "questions": [
+        {
+          "id": "tak2-q1",
+          "type": "multiple_choice",
+          "prompt": "Who is the noble messenger in 81:19?",
+          "options": [
+            "Mika’il",
+            "Malik",
+            "Gabriel (Jibril)",
+            "Israfil"
+          ],
+          "correct": [
+            2
+          ],
+          "points": 1,
+          "explanation": "81:19: “…a word [conveyed by] a noble messenger [i.e., Gabriel]” (quran.com/81/19).",
+          "sc": "cu_mvdiwond0c206bd4#0"
+        },
+        {
+          "id": "tak2-q2",
+          "type": "fill_blank",
+          "prompt": "81:27 “It is not except a ___ to the worlds.”",
+          "options": [
+            "reminder",
+            "story"
+          ],
+          "correct": [],
+          "points": 1,
+          "blanks": [
+            [
+              "reminder",
+              "Reminder"
+            ]
+          ],
+          "explanation": "81:27: “It is not except a reminder to the worlds” (quran.com/81/27).",
+          "sc": "cu_mvdiwond0c206bd4#0"
+        },
+        {
+          "id": "tak2-q3",
+          "type": "multi_select",
+          "prompt": "Which are sworn by in 81:15–18? (select all that apply)",
+          "options": [
+            "The retreating stars",
+            "The night as it closes in",
+            "The dawn when it breathes",
+            "The mountains moving"
+          ],
+          "correct": [
+            0,
+            1,
+            2
+          ],
+          "points": 2,
+          "explanation": "81:15–18 (quran.com/81/15, quran.com/81/17, quran.com/81/18).",
+          "sc": "cu_mvdiwond0c206bd4#0"
+        },
+        {
+          "id": "tak2-q4",
+          "type": "true_false",
+          "prompt": "81:25 says the Qur’an is not the word of a devil.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct": [
+            0
+          ],
+          "points": 1,
+          "explanation": "81:25: “And it [i.e., the Qur’an] is not the word of a devil, expelled [from the heavens]” (quran.com/81/25).",
+          "sc": "cu_mvdiwond0c206bd4#0"
+        },
+        {
+          "id": "tak2-q5",
+          "type": "multiple_choice",
+          "prompt": "81:20–21: how is Jibril described?",
+          "options": [
+            "Powerful, secure, obeyed and trustworthy",
+            "Sleeping",
+            "Unknown",
+            "Weak and hidden"
+          ],
+          "correct": [
+            0
+          ],
+          "points": 1,
+          "explanation": "81:20–21 (quran.com/81/20, quran.com/81/21).",
+          "sc": "cu_mvdiwond0c206bd4#1"
+        },
+        {
+          "id": "tak2-q6",
+          "type": "multiple_choice",
+          "prompt": "81:22–24: which is TRUE of the Prophet ﷺ?",
+          "options": [
+            "He is mad",
+            "He withholds knowledge of the unseen",
+            "He speaks the word of a devil",
+            "He saw Gabriel in the clear horizon"
+          ],
+          "correct": [
+            3
+          ],
+          "points": 1,
+          "explanation": "81:22–24: he is not mad, he saw Gabriel in the clear horizon and he does not withhold the unseen (quran.com/81/22, quran.com/81/23, quran.com/81/24).",
+          "sc": "cu_mvdiwond0c206bd4#1"
+        },
+        {
+          "id": "tak2-q7",
+          "type": "multiple_choice",
+          "prompt": "Sahih al-Bukhari 3232: how many wings did the Prophet ﷺ see Gabriel having?",
+          "options": [
+            "6",
+            "600",
+            "60",
+            "6000"
+          ],
+          "correct": [
+            1
+          ],
+          "points": 1,
+          "explanation": "Sahih al-Bukhari 3232: “the Prophet ﷺ had seen Gabriel having 600 wings” (sunnah.com/bukhari:3232).",
+          "sc": "cu_mvdiwond0c206bd4#1"
+        },
+        {
+          "id": "tak2-q8",
+          "type": "multiple_choice",
+          "prompt": "81:29: our will happens only when…",
+          "options": [
+            "We are old",
+            "Allah wills",
+            "We are strong",
+            "We are rich"
+          ],
+          "correct": [
+            1
+          ],
+          "points": 1,
+          "explanation": "81:29: “And you do not will except that Allah wills – Lord of the worlds” (quran.com/81/29).",
+          "sc": "cu_mvdiwond0c206bd4#2"
+        },
+        {
+          "id": "tak2-q9",
+          "type": "multiple_choice",
+          "prompt": "A classmate says the Qur’an is just a book like any other. What evidence can you give?",
+          "options": [
+            "It is long",
+            "Because my teacher says",
+            "It has pictures",
+            "81:19–25: it is the word conveyed by a noble messenger, not the word of a devil"
+          ],
+          "correct": [
+            3
+          ],
+          "points": 1,
+          "explanation": "81:19–25 (quran.com/81/19 to quran.com/81/25).",
+          "sc": "cu_mvdiwond0c206bd4#2"
+        },
+        {
+          "id": "tak2-q10",
+          "type": "true_false",
+          "prompt": "Following the Qur’an means choosing the right course (81:27–28).",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct": [
+            0
+          ],
+          "points": 1,
+          "explanation": "81:27–28: “a reminder… for whoever wills among you to take a right course” (quran.com/81/27, quran.com/81/28).",
+          "sc": "cu_mvdiwond0c206bd4#2"
+        }
+      ],
+      "year": 6,
+      "topic": "cu_mvdiwond0c206bd4",
+      "subject": "Islamic B",
+      "teacher": "u_mv1dcr34cce3ba672a",
+      "topicInfo": {
+        "yr": "Year 6",
+        "term": "Term 2",
+        "wk": 7,
+        "title": "Surah At-Takwir (2)"
+      }
     }
   ]
 }
